@@ -1,0 +1,1 @@
+# Willkommen zum TwitchPlaysEverything wiki!
